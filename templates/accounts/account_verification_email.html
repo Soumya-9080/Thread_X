@@ -1,0 +1,17 @@
+
+{% autoescape off %}
+
+Hii {{ user.first_name }},
+
+Thank you for Registering with us.
+
+Please click the link below to activate your account:
+http://{{ domain }}{% url 'activate' uidb64=uid token=token %}
+
+If you did not create this account, you can safely ignore this email.
+
+Best regards,  
+THREAD-X Team
+
+{% endautoescape %}
+
